@@ -1,5 +1,6 @@
 # VideoSonic Industrias Lorenzo Adapters
 
+[INSTRUCCIONES PARA FABRICARLOS AQUÍ / BUILD INSTRUCTIONS HERE](MANUFACTURE.md)
 
 # ```SPANISH```
 
